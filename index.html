@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="This is the home page for Tripco, a travel planner and currency converter app"/>
   <title>Tripco | Home</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,10 +22,10 @@
   <link rel="icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" href="/web-app-manifest-192x192.png" sizes="192x192" />
   <link rel="icon" type="image/png" href="/web-app-manifest-512x512.png" sizes="512x512" />
-  <!-- styles -->
+  <!-- Styles -->
   <link rel="stylesheet" href="/css/styles.css" />
-  <!-- js -->
-  <script type="module" src="/src/js/main.js"></script>
+  <!-- JS -->
+  <script type="module" src="/src/js/home.js"></script>
 </head>
 
 <body>
@@ -35,7 +36,7 @@
   <section class="hero">
     <img src="/images/Istanbul_bridge.webp" alt="Istanbul Bridge" loading="lazy" />
     <div class="hero-text">
-      <h2>Discover Your Next Destination</h2>
+      <h1>Discover Your Next Destination</h1>
       <p>Plan trips, explore cities, and manage your travel details all in one place.</p>
       <a href="/explore.html" class="cta-button">Start Exploring</a>
     </div>
@@ -43,32 +44,46 @@
 
   <!-- Search Bar -->
   <section class="search">
+    <div class="search-details">
+      <img src="/images/travel1.webp" alt="Search Icon" loading="lazy" />
+    </div>
     <div class="search-info">
-      <h3>Search for a City</h3>
-      <form id="city-search-form">
-        <input type="text" id="city-input" placeholder="Enter city name..." required />
+      <h2>Welcome to Tripco</h2>
+      <h3>Where will you Journey take you?</h3>
+      <p>Find your next destination
+      <form id="city-search-form" autocomplete="off">
+        <input type="text" id="city-input" placeholder="Enter city, state, or country..." required />
         <button type="submit">Search</button>
       </form>
+      <!-- Suggestions List -->
+      <ul id="city-suggestions" class="suggestions-list"></ul>
+
     </div>
   </section>
 
   <!-- Currency Converter Widget -->
   <section class="currency-converter">
-    <h3>Currency Converter</h3>
-    <form id="currency-form">
-      <input type="number" id="amount" placeholder="Amount" required />
-      <select id="from-currency"></select>
-      <select id="to-currency"></select>
-      <button type="submit">Convert</button>
-    </form>
-    <div id="conversion-result"></div>
+    <div class="currency-details">
+      <h2>Travel Smarter with Real-Time Rates
+        <h3>Know your budget before you go</h3>
+        <p>Convert currencies instantly and stay in control of your travel expenses.
+        <form id="currency-form">
+          <input type="number" id="amount" placeholder="Amount" required />
+          <select id="from-currency"></select>
+          <select id="to-currency"></select>
+          <button type="submit">Convert</button>
+        </form>
+        <div id="conversion-result">
+        </div>
+    </div>
+    <img src="/images/currency.webp" alt="Currency Converter" loading="lazy" />
   </section>
 
   <!-- Recent Destinations -->
   <section class="recent-destinations">
     <h3>Recently Viewed Destinations</h3>
     <div id="recent-cards" class="card-container">
-      <!-- Cards dynamically injected here -->
+      <!-- Recent cards will be here -->
     </div>
   </section>
 

@@ -8,7 +8,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "lint": "eslint . --ext .js,.mjs",
+    "lint": "eslint src --ext .js,.mjs",
     "format": "prettier --write ."
   },
   "repository": {

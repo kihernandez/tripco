@@ -4,7 +4,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tripco | Planner</title>
+  <meta name="description" content="This is the explore page for Tripco, where you can discover new travel destinatoins and get inspired for you next trip"/>
+  <title>Tripco | Explore</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -21,10 +22,10 @@
   <link rel="icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" href="/web-app-manifest-192x192.png" sizes="192x192" />
   <link rel="icon" type="image/png" href="/web-app-manifest-512x512.png" sizes="512x512" />
-  <!-- styles -->
+  <!-- Styles -->
   <link rel="stylesheet" href="/css/styles.css" />
-  <!-- js -->
-  <script type="module" src="/src/js/main.js"></script>
+  <!-- JS -->
+  <script type="module" src="/src/js/explore.js"></script>
 </head>
 
 <body>
@@ -33,9 +34,9 @@
 
   <!-- Hero Section -->
   <section class="hero">
-    <img src="/images/city.webp" alt="SKyline of a city" loading="lazy" />
+    <img src="/images/city.webp" alt="Skyline of a city" loading="lazy" />
     <div class="hero-text">
-      <h2>Explore the World with Confidence</h2>
+      <h1>Explore the World with Confidence</h1>
       <p>Plan. Budget. Go</p>
     </div>
   </section>
@@ -44,14 +45,14 @@
   <section class="explore-controls">
     <h3>Discover Cities</h3>
     <div class="toggle-buttons">
-      <button id="btn-regions">Regions</button>
-      <button id="btn-populated">Top Populated</button>
+      <button id="btn-all">All</button>
+      <button id="btn-large">Large Cities</button>
+      <button id="btn-small">Small Cities</button>
       <button id="btn-random">Random</button>
-      <button id="btn-countries">Top Countries</button>
     </div>
   </section>
 
-  <!--Explore Cards Dynamically-->
+  <!-- Explore Cards -->
   <section class="explore-cards"></section>
 
   <!-- Footer Placeholder -->

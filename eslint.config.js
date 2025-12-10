@@ -7,6 +7,7 @@ import eslintConfigPrettier from "eslint-config-prettier";
 export default [
   {
     files: ["**/*.js", "**/*.mjs"],
+    ignores: ["dist/", "node_modules/"],
     languageOptions: {
       ecmaVersion: "latest",
       sourceType: "module",
@@ -20,8 +21,7 @@ export default [
       ...eslintConfigPrettier.rules,
       "prettier/prettier": "warn", // Prettier formatting issues show as warnings
       "no-unused-vars": "warn", // Warn on unused variables
-      "no-console": "warn", // Console statements are warnings, not errors
+      "no-console": "off", // Console statements are warnings, not errors
     },
-    ignores: ["dist/", "node_modules/"],
   },
 ];

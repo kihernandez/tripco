@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="This is the planner page for Tripco, where you can save and manage your favorite travel destinations"/>
   <title>Tripco | Planner</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,10 +22,10 @@
   <link rel="icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" href="/web-app-manifest-192x192.png" sizes="192x192" />
   <link rel="icon" type="image/png" href="/web-app-manifest-512x512.png" sizes="512x512" />
-  <!-- styles -->
+  <!-- Styles -->
   <link rel="stylesheet" href="/css/styles.css" />
-  <!-- js -->
-  <script type="module" src="/src/js/main.js"></script>
+  <!-- JS -->
+  <script type="module" src="/src/js/planner.js"></script>
 </head>
 
 <body>
@@ -32,17 +33,22 @@
   <header class="header-logo" id="main-header"></header>
 
   <!-- Hero Section -->
-  <section class="hero">
-    <img src="/images/planner.webp" alt="Image of a map and passport" loading="lazy" />
-    <div class="hero-text">
-      <h2>Every Great Trip Starts With a Plan.</h2>
-      <p>Organize your routes, activities, and budget in one place.</p>
+  <section class="planner-intro">
+    <div class="intro-image">
+      <img src="/images/group1.webp" alt="Image of a map and passport" loading="lazy" />
+    </div>
+    <div class="intro-text">
+      <h2>Your Personal Travel Planner</h2>
+      <p>Easily save and manage your favorite destinations. Keep all your travel details organized and accessible
+        whenever you need them.</p>
     </div>
   </section>
+
   <!-- Planner Cards Placeholder -->
-  <section class="planner-cards" id="planner-cards">
-    <h3>Your Saved Destinations</h3>
-    <!-- JS will inject saved city cards here -->
+  <section class="planner">
+    <h2>My Saved Destinations</h2>
+    <div class="planner-cards" id="planner-cards"></div>
+    <!-- JS will show saved cities -->
   </section>
 
   <!-- Footer placeholder -->
